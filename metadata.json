@@ -1,0 +1,6 @@
+{
+  "name": "Sonora",
+  "description": "High-performance offline music player with equalizer, synced lyrics, dynamic album-art theming, playlists, and sleep timer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
